@@ -1,0 +1,8 @@
+/*
+!/.gitignore
+!/rev/
+/rev/*
+!/rev/demos/
+/rev/demos/*
+!/rev/demos/bin/
+!/rev/demos/bin/**
